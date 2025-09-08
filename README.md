@@ -61,7 +61,7 @@ The returns dashboard can pinpoint specific products or geographic locations wit
 ![Executive Dashboard](screenshots/executive_dashboard.png)
 ![Map Dashboard](screenshots/map_dashboard.png)
 ![Product Detail Dashboard](screenshots/product_detail_dashboard.png)
-![Customer Detail Dashboard](screenshots/customer_deatail_dashboard.png)
+![Customer Detail Dashboard](screenshots/customer-detail_dashboard.png)
 <a id="author"></a>
 ## 👤 Author
 **Reshmitha Marupaka**  
