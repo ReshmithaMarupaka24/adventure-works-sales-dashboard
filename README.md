@@ -9,7 +9,6 @@ This repository contains the Power BI report for analyzing key business metrics 
 - [Key Business Insights](#key-business-insights)
 - [Author](#author)
 
-Key Business Insights
 ## Key Features
 The report is divided into several interactive dashboards:
 
