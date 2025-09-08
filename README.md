@@ -54,7 +54,14 @@ The time series analysis within the report can uncover monthly or quarterly tren
 
 ### Returns Analysis: 
 The returns dashboard can pinpoint specific products or geographic locations with high return rates. Identifying that a product, like a "Road Tire Tube," has a high return rate due to a potential defect can lead to strategic decisions to address product quality.
-
+## Screenshots
+![Sales Data Model](screenshots/sales_data_model.png)
+![Returns Data Model](screenshots/returns_data_model.png)
+![Executive Dashboard](screenshots/executive_dashboard.png)
+![Map Dashboard](screenshots/map_dashboard.png)
+![Product Detail Dashboard](screenshots/product_detail_dashboard.png)
+![Customer Detail Dashboard](screenshots/customer_deatail_dashboard.png)
+<a id="author"></a>
 ## 👤 Author
 **Reshmitha Marupaka**  
 - GitHub: [ReshmithaMarupaka24](https://github.com/ReshmithaMarupaka24)  
